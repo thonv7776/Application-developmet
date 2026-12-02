@@ -1,0 +1,13 @@
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\bin\Debug\net10.0\MVCConsoleApp.Data.deps.json
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\bin\Debug\net10.0\MVCConsoleApp.Data.dll
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\bin\Debug\net10.0\MVCConsoleApp.Data.pdb
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.csproj.AssemblyReference.cache
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.AssemblyInfoInputs.cache
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.AssemblyInfo.cs
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.csproj.CoreCompileInputs.cache
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.dll
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\refint\MVCConsoleApp.Data.dll
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConsoleApp.Data.pdb
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\ref\MVCConsoleApp.Data.dll
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.Data\obj\Debug\net10.0\MVCConso.7660EB66.Up2Date

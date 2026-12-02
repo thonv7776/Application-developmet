@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="ReadMe.md" />
+    <File Path="databasescheme.sql" />
+    <File Path="sampledata.sql" />
+  </Folder>
+  <Project Path="MVCConsoleApp.BusinessLogic/MVCConsoleApp.BusinessLogic.csproj" />
+  <Project Path="MVCConsoleApp.Data/MVCConsoleApp.Data.csproj" />
+  <Project Path="MVCConsoleApp.WindowsForm/MVCConsoleApp.WindowsForm.csproj" Id="c72609b8-6f95-4841-8696-656592af14b5" />
+</Solution>
