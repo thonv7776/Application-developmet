@@ -131,7 +131,7 @@ namespace MVCConsoleApp.BusinessLogic.Services
             return _service.GetById(id);
         }
 
-        // Search by name or email. This is our extension feature.
+        // Search by name or email. This is my extension feature.
         // roleId = null means all roles.
         public List<Person> Search(int? roleId, string? keyword)
         {

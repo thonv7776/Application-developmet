@@ -191,7 +191,7 @@ namespace MVCConsoleApp.Data.Services
                     return command.ExecuteNonQuery() > 0;
                 }
             }
-        }
+        }   
 
         // ----- Helper methods (only this class uses them) -----
         // One SELECT used by GetAll, GetByRole, GetById and Search.

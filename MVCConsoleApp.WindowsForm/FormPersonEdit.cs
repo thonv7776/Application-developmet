@@ -81,10 +81,18 @@ namespace MVCConsoleApp.WindowsForm
             // FromPerson changes all the values into text.
             PersonInput input = PersonInput.FromPerson(person);
 
+
+
+
+
             // Choose the role of this person.
             comboBoxRole.SelectedValue = input.RoleId;
             // A person can not change the role.
             comboBoxRole.Enabled = false;
+
+
+
+
 
             // Put each value in its box.
             textBoxFullName.Text = input.FullName;
@@ -112,6 +120,9 @@ namespace MVCConsoleApp.WindowsForm
         {
             return comboBoxRole.SelectedValue is int id ? id : 0;
         }
+
+
+
 
         // Each role has its own panel with its own boxes. Show only one panel.
         private void ShowRolePanel()

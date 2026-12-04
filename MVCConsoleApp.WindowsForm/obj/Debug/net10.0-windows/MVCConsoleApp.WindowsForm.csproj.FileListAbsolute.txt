@@ -46,6 +46,7 @@ C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN
 C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\bin\Debug\net10.0-windows\MVCConsoleApp.Data.pdb
 C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\obj\Debug\net10.0-windows\MVCConsoleApp.WindowsForm.csproj.AssemblyReference.cache
 C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\obj\Debug\net10.0-windows\MVCConsoleApp.WindowsForm.FormPerson.resources
+C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\obj\Debug\net10.0-windows\MVCConsoleApp.WindowsForm.FormPersonEdit.resources
 C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\obj\Debug\net10.0-windows\MVCConsoleApp.WindowsForm.csproj.GenerateResource.cache
 C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\obj\Debug\net10.0-windows\MVCConsoleApp.WindowsForm.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\thong\Downloads\COMP1841\GREENWICH\Learning\App develop\BuiMinhThong_FN_GCS240123\MVCConsoleApp\MVCConsoleApp.WindowsForm\obj\Debug\net10.0-windows\MVCConsoleApp.WindowsForm.AssemblyInfoInputs.cache
