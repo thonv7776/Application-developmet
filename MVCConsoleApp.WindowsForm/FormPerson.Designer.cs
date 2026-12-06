@@ -68,7 +68,8 @@ namespace MVCConsoleApp.WindowsForm
             comboBoxFilterRole.Location = new Point(100, 54);
             comboBoxFilterRole.Name = "comboBoxFilterRole";
             comboBoxFilterRole.Size = new Size(150, 23);
-            comboBoxFilterRole.TabIndex = 2;            
+            comboBoxFilterRole.TabIndex = 2;
+            comboBoxFilterRole.SelectedIndexChanged += comboBoxFilterRole_SelectedIndexChanged;
             // 
             // labelSearch
             // 

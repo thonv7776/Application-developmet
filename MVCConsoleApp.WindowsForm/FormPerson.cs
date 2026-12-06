@@ -170,7 +170,12 @@ namespace MVCConsoleApp.WindowsForm
 
         // ----- What happens when the user does something -----
         // The user chose another role: show the list again.
-            
+       
+        private void comboBoxFilterRole_SelectedIndexChanged(object? sender, EventArgs e)
+        {
+            LoadData();
+        }
+
 
         // The user typed in the search box: show the list again.
         private void textBoxSearch_TextChanged(object? sender, EventArgs e)
